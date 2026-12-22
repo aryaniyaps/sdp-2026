@@ -1,6 +1,6 @@
 # Versions the pipeline was run with (Python 3.12, CUDA 13 wheels, RTX 4070 Laptop / Ada).
 torch==2.14.0
-transformers==5.16.1
+transformers==5.25.0
 peft==0.20.0
 datasets==5.0.1
 accelerate==1.14.0
